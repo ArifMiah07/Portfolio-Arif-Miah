@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import LandingPageNavbar from "./LandingPageNavbar";
+import image4 from "../../../../assets/images/hero_sample/aaaaimage4.png";
 
 // import gsap from 'gsap';
 
@@ -35,9 +36,9 @@ export default function LandingPage() {
      * add animation
      *
      */
-    <div className="z-1 landingPageBg box-border w-full min-h-screen " >
+    <div className="z-1 landingPageBg box-border w-full  ">
       {/* header section */}
-      <header className="relative w-full h-full flex items-center px-6 py-2 ">
+      <header className="relative w-full flex items-center px-6 py-2 ">
         {/* nav section*/}
         <nav
           className={`w-full z-2  fixed flex items-center justify-center  ${
@@ -49,12 +50,15 @@ export default function LandingPage() {
           <LandingPageNavbar scrollPositionY={scrollPositionY} />
         </nav>
       </header>
-      <main className="  w-full h-screen flex flex-col items-center justify-center  ">
-        <section className="  w-full h-full flex flex-col items-center justify-center  ">
+      <main className=" w-full flex flex-col items-center justify-center  ">
+        <section className="  w-full flex flex-col items-center justify-center  ">
+          <div className="flex flex-col ">
+            <img src={image4} className="w-full  p-12 " alt="" />
+          </div>
           {/* this is the heading of landing page */}
-          <div className="w-full flex flex-col items-center justify-center ">
+          <div className="w-full min-h-screen flex flex-col items-center justify-center ">
             <h1 className=" gradientName uppercase text-center font-black text-7xl  ">
-              <span>Junior</span>
+              {/* <span>Junior</span> */}
               <span> Full Stack</span>
               <span> Developer</span>
             </h1>
@@ -66,7 +70,7 @@ export default function LandingPage() {
               web technologies.
             </p>
             {/* CTA btns */}
-            <div className="w-full h-full flex flex-row items-center justify-evenly  gap-6  ">
+            <div className="w-full h-full flex flex-row items-center justify-evenly gap-6 mb-12  ">
               <button
                 className={` text-lg font-semibold landingPageCTA px-5 py-2  `}>
                 My Resume

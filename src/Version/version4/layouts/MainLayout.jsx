@@ -1,5 +1,5 @@
 /**
- * this is the main layout for version 4
+ * Main Layout Page in Version 4
  */
 
 import { Outlet } from "react-router-dom";
@@ -22,13 +22,13 @@ export default function MainLayout() {
   }, []);
 
   return (
-    <div className="  w-full min-h-screen border-8 border-blue-600">
-        <nav className="w-full flex items-center justify-center border border-red-400 ">
-          <NavBar4 scrollPositionY={scrollPositionY}></NavBar4>{" "}
-        </nav>
-          <div className=" w-full h-full border-4 border-pink-400 ">
-            <Outlet />
-          </div>
+    <div className=" w-full min-h-screen border-8 border-blue-600">
+      <nav className="w-full flex items-center justify-center border border-red-400 ">
+        <NavBar4 scrollPositionY={scrollPositionY}></NavBar4>{" "}
+      </nav>
+      <div className=" w-full h-full border-4 border-pink-400 ">
+        <Outlet />
+      </div>
     </div>
   );
 }
