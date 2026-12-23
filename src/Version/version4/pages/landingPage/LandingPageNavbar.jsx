@@ -1,17 +1,18 @@
-import { useContext, useState } from "react";
+// import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
 import PropTypes from "prop-types";
-import { AuthContext } from "../../contexts/AuthContext";
+import { useState } from "react";
+// import { AuthContext } from "../../contexts/AuthContext";
 
 export default function LandingPageNavbar({ scrollPositionY }) {
-  const { user, handleLogoutUser } = useContext(AuthContext);
+  // const { user, handleLogoutUser } = useContext(AuthContext);
   // states
   const [isDark, setIsDark] = useState(true);
   // functionalities
   function handleToggleTheme() {
     setIsDark(!isDark);
   }
-  const isAdmin = true;
+  // const isAdmin = true;
 
   console.log(scrollPositionY);
 
@@ -42,23 +43,23 @@ export default function LandingPageNavbar({ scrollPositionY }) {
         }`}>
         <ul className="flex flex-row items-center gap-6 ">
           <li>
-            <Link to={`/v4/home`}>
+            <Link to={`/`}>
               <span>Home</span>
             </Link>
           </li>
           <li>
-            <Link to={`/v4/about`}>
+            <Link to={`/about`}>
               <span>About</span>
             </Link>
           </li>
           <li>
-            <Link to={`/v4/blog`}>
-              <span>Blog</span>
+            <Link to={`/blogs`}>
+              <span>Blogs</span>
             </Link>
           </li>
           <li>
-            <Link to={`/v4/lib`}>
-              <span>Lib</span>
+            <Link to={`/projects`}>
+              <span>Projects</span>
             </Link>
           </li>
         </ul>
@@ -73,15 +74,15 @@ export default function LandingPageNavbar({ scrollPositionY }) {
         <button className="w-[48px] " onClick={handleToggleTheme}>
           {isDark ? <span>Light</span> : <span>Dark</span>}
         </button>
-        {user && (
+        {/* {user && (
           <button
             type="button"
             className="text-white userName bg-green-500 rounded-full capitalize px-3 py-1 text-md">
             <Link to={`/v4/user-profile`}> {user.displayName.slice(0, 1)}</Link>
           </button>
-        )}
+        )} */}
 
-        {isAdmin && (
+        {/* {isAdmin && (
           <div>
             {user ? (
               // TODO: fix this later
@@ -113,7 +114,7 @@ export default function LandingPageNavbar({ scrollPositionY }) {
               </div>
             )}
           </div>
-        )}
+        )} */}
       </div>
     </div>
   );
