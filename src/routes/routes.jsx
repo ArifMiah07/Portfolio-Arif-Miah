@@ -10,105 +10,82 @@ import { createBrowserRouter } from "react-router-dom";
 // import Register from "../Version/version4/pages/auth/register";
 // import Login from "../Version/version4/pages/auth/login";
 // import UserProfile from "../Version/version4/pages/auth/UserProfile";
-import About3 from "../Version/version3/pages/About/About";
-import Blogs3 from "../Version/version3/pages/Blogs/Blogs";
-import Projects3 from "../Version/version3/pages/Projects/Projects";
-import Portfolio4 from "../Version/version4/Portfolio4";
-import HomePage4 from "../Version/version4/pages/home/Home";
-import LandingPage from "../Version/version4/pages/landingPage/LandingPage";
-import Preloader from "../Version/version4/components/Preloader";
+
+import Projects4 from "../Version/version4/pages/project/Projects4";
+import Blogs4 from "../Version/version4/pages/blog/Blogs4";
+import About4 from "../Version/version4/pages/about/About4";
+import Home4 from "../Version/version4/pages/home/Home";
+import Main from "../layouts/Mian/Main";
+import ErrorPage4 from "../Version/version4/pages/shared/ErrorPage/ErrorPage4";
 
 const router = createBrowserRouter([
   {
     path: "/",
+    errorElement: <ErrorPage4 />,
+    element: <Main />,
     children: [
       {
-        index: true,
-        element: (
-          <Preloader>
-            <LandingPage />
-          </Preloader>
-        ),
+        path: "",
+        element: <Home4 />,
       },
       {
-        element: <Portfolio4 />,
-        children: [
-          {
-            path: "home", // matches /home
-            element: <HomePage4 />,
-          },
-          {
-            path: "about", // matches /about
-            element: <About3 />,
-          },
-          {
-            path: "blogs", // matches /blogs
-            element: <Blogs3 />,
-          },
-          {
-            path: "projects", // matches /projects
-            element: <Projects3 />,
-          },
-        ],
+        path: "about",
+        element: <About4 />,
       },
-      // {
-      //   path: "register", // matches /register
-      //   element: <Register />,
-      // },
-      // {
-      //   path: "login", // matches /login
-      //   element: <Login />,
-      // },
-      // {
-      //   path: "user-profile", // matches /user-profile
-      //   element: <UserProfile />,
-      // },
+      {
+        path: "blogs",
+        element: <Blogs4 />,
+      },
+      {
+        path: "projects",
+        element: <Projects4 />,
+      },
     ],
   },
-  // {
-  //   path: "/v2",
-  //   element: <Main />,
-  //   children: [
-  //     {
-  //       index: true,
-  //       element: <Terminal />,
-  //     },
-  //   ],
-  // },
-  // {
-  //   path: "/v3",
-  //   element: <Portfolio3 />,
-  //   children: [
-  //     {
-  //       index: true, // matches /v3
-  //       element: <Home3 />,
-  //     },
-  //     {
-  //       path: "about", // matches /v3/about
-  //       element: <About3 />,
-  //     },
-  //     {
-  //       path: "blogs",
-  //       element: <Blogs3 />,
-  //     },
-  //     {
-  //       path: "skills",
-  //       element: <Skills3 />,
-  //     },
-  //     {
-  //       path: "projects",
-  //       element: <Projects3 />,
-  //     },
-  //     {
-  //       path: "contact",
-  //       element: <Contact3 />,
-  //     },
-  //     {
-  //       path: "blur-bg",
-  //       element: <BlurGradientBackground />,
-  //     },
-  //   ],
-  // },
 ]);
+// {
+//   path: "/v2",
+//   element: <Main />,
+//   children: [
+//     {
+//       index: true,
+//       element: <Terminal />,
+//     },
+//   ],
+// },
+// {
+//   path: "/v3",
+//   element: <Portfolio3 />,
+//   children: [
+//     {
+//       index: true, // matches /v3
+//       element: <Home3 />,
+//     },
+//     {
+//       path: "about", // matches /v3/about
+//       element: <About3 />,
+//     },
+//     {
+//       path: "blogs",
+//       element: <Blogs3 />,
+//     },
+//     {
+//       path: "skills",
+//       element: <Skills3 />,
+//     },
+//     {
+//       path: "projects",
+//       element: <Projects3 />,
+//     },
+//     {
+//       path: "contact",
+//       element: <Contact3 />,
+//     },
+//     {
+//       path: "blur-bg",
+//       element: <BlurGradientBackground />,
+//     },
+//   ],
+// },
 
 export default router;
