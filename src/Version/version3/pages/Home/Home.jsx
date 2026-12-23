@@ -19,15 +19,19 @@ const Home = () => {
   };
 
   return (
-    <div className="bg-red-50 mx-auto w-full h-screen grid grid-cols-1 lg:grid-cols-12 lg:overflow-hidden  
-    " >
+    <div
+      className="bg-red-50 mx-auto w-full h-screen grid grid-cols-1 lg:grid-cols-12 lg:overflow-hidden  
+    ">
       {/* left */}
       <section
         className={` md:fixed xl:static 2xL:static transition-all duration-300 ease-in-out ${
-          sideBarClose ? "w-full h-[100px] md:h-[55px] lg:h-full xl:h-full 2xl-h-full mx-auto lg:col-span-3" : "w-full lg:col-span-1 h-[100px] md:h-[55px] lg:h-full xl:h-full 2xl-h-full "
+          sideBarClose
+            ? "w-full h-[100px] md:h-[55px] lg:h-full xl:h-full 2xl-h-full mx-auto lg:col-span-3"
+            : "w-full lg:col-span-1 h-[100px] md:h-[55px] lg:h-full xl:h-full 2xl-h-full "
         } bg-[#1B8B09] h-full p-1 lg:p-1 z-50 lg:z-50`}>
         <ScrollContainer>
-          <LeftSideBar className=""
+          <LeftSideBar
+            className=""
             handleSideBar={handleSideBar}
             isSideBarClose={sideBarClose}></LeftSideBar>
         </ScrollContainer>

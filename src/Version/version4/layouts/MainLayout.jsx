@@ -22,11 +22,11 @@ export default function MainLayout() {
   }, []);
 
   return (
-    <div className=" w-full min-h-screen border-8 border-blue-600">
-      <nav className="w-full flex items-center justify-center border border-red-400 ">
+    <div className=" w-full min-h-screen ">
+      <nav className="w-full flex items-center justify-center ">
         <NavBar4 scrollPositionY={scrollPositionY}></NavBar4>{" "}
       </nav>
-      <div className=" w-full h-full border-4 border-pink-400 ">
+      <div className=" w-full h-full">
         <Outlet />
       </div>
     </div>
